@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=14,8,22,32,9&height=300&section=header&text=%F0%9F%92%AACODE%20CRAFTSMAN&fontSize=60&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20MERN%20Specialist%20%7C%20UI/UX%20Designer&descSize=20&descAlignY=60&descAlign=50"/>
+<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=14,8,22,32,9&height=300&section=header&text=%F0%9F%92%AACODE%20CRAFTSMAN&fontSize=60&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20MERN%20Specialist%20%7C%20UI/UX%20Designer&descSize=20&descAlignY=60&descAlign=50](https://capsule-render.vercel.app/api?type=transparent&height=300&color=graywhite&text=SAHIL%20SHARMA&textBg=false&fontAlign=50&fontSize=90&animation=fadeIn)"/>
 
 <div align="center">
 
